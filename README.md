@@ -38,7 +38,7 @@ Find and replace across files, inside Office documents too, with undo on every r
 ## Self-hosted
 
 **[RSCanvas](https://github.com/RootSwitch/rscanvas-release)** - the monitoring platform.
-A robust, unified successor to Canvas-Suite, albeit still in alpha. SNMP polling,
+A robust, unified successor to Canvas-Suite, albeit currently in beta. SNMP polling,
 reachability, syslog and traps, alerting, and wall boards driven by your own network
 diagram, all in one self-hosted process.
 **[Try it](https://rootswitch.github.io/rscanvas-demo/)**
